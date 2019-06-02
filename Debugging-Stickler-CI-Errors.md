@@ -38,7 +38,8 @@ do something
 
 <img width="778" alt="Screen Shot 2019-06-02 at 9 19 38 AM" src="https://user-images.githubusercontent.com/22144490/58758173-9a3de380-8517-11e9-904c-58bfe2f7ca49.png">
 
-This is an issue with the order in which the libraries are imported into your code. There are different ways of solving this based on your IDE. If you are using eclipse just do  `ctrl + shift + O" on windows or 'cmnd + shift + O` on mac. If you are using intelliJ, there is no easy way to do this. 
+This is an issue with the order in which the libraries are imported into your code. There are different ways of solving this based on your IDE. If you are using eclipse just do  `ctrl + shift + O` on windows or `cmnd + shift + O` on mac. 
+If you are using intelliJ, there is no easy way to do this: 
 * You can manually arrange it if your list of import statements is small
 * Open **settings (preferences on mac)** -> **Editor** -> **Code Style** -> **Java**
  Click on ‘Imports‘ tab. In ‘Import Layout‘ area, you can arrange the import order by selecting the import type and clicking on the arrow at the bottom of the preferences page. Once the changes are done apply the new settings.
