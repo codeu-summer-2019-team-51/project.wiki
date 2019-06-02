@@ -4,7 +4,7 @@ Debugging those pesky Stickler CI errors can be difficult. This wiki gives you s
 ## Indentation
 <img width="528" alt="Screen Shot 2019-06-02 at 8 59 03 AM" src="https://user-images.githubusercontent.com/22144490/58757941-fe12dd00-8514-11e9-9ad5-0db0edf5f07a.png">
 
-This is simply an indentation issue. And while IDEs like intelliJ does have auto-formatting options it is better to use atom + atom-beautify (a package) and use that to format the whole code.
+This is simply an indentation issue. You can change the code formatting settings on your IDEs for Java. For JS/CSS/HTML it is better to use atom + atom-beautify (a package).
 
 ## Unused method
 <img width="525" alt="Screen Shot 2019-06-02 at 9 03 41 AM" src="https://user-images.githubusercontent.com/22144490/58757984-5649df00-8515-11e9-9055-d344d8f8ddef.png">
