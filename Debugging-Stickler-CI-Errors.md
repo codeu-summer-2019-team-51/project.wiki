@@ -10,8 +10,8 @@ This is simply an indentation issue. And while IDEs like intelliJ does have auto
 <img width="525" alt="Screen Shot 2019-06-02 at 9 03 41 AM" src="https://user-images.githubusercontent.com/22144490/58757984-5649df00-8515-11e9-9055-d344d8f8ddef.png">
 
 The highlighted issue pertains to a method being defined but never being called. You could do two things: 
-* check where this method is called and add a semi-colon behind it 
-* type out `// eslint-disable-line no-unused-vars` next to the method declaration
+* Check where this method is called and add a semi-colon behind it 
+* Type out `// eslint-disable-line no-unused-vars` next to the method declaration
 
 ## Braces issue
 <img width="611" alt="Screen Shot 2019-06-02 at 9 07 42 AM" src="https://user-images.githubusercontent.com/22144490/58758045-e8ea7e00-8515-11e9-8ee8-83bb84fef5cb.png">
@@ -35,4 +35,8 @@ do something
 }
 ```
 
-## 
+## The "unexpected block statement"
+
+<img width="831" alt="Screen Shot 2019-06-02 at 9 13 17 AM" src="https://user-images.githubusercontent.com/22144490/58758098-affed900-8516-11e9-80a2-b859d92c0b9e.png">
+
+
